@@ -24,4 +24,4 @@ The PostgreSQL database driver supports socket time outs via the ``socketTimeout
 The MySQL database driver (Connector/J) supports socket time outs via the ``socketTimeout`` property.  See [this page](https://dev.mysql.com/doc/connector-j/5.1/en/connector-j-reference-configuration-properties.html) for relevant information.
 
 ### SQL Server
-The [Microsoft SQL Server driver](https://github.com/Microsoft/mssql-jdbc) supports socket time outs via the ``socketTimeout`` property.  See [this page](https://github.com/Microsoft/mssql-jdbc/wiki/SocketTimout) for relevant information.
+The [Microsoft SQL Server driver](https://github.com/Microsoft/mssql-jdbc) supports socket time outs via the ``socketTimeout`` property.  See [this page](https://github.com/Microsoft/mssql-jdbc/wiki/SocketTimeout) for relevant information.
